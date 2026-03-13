@@ -1,0 +1,4 @@
+scenario,team,season,wins,point_diff,efficiency_score
+Conservative,DAL,2023,12,194,0.030684988785749316
+Balanced,DAL,2023,12,194,0.02833444094626137
+Aggressive,DAL,2023,12,194,0.02435776501001765

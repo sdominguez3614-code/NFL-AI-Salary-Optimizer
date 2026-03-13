@@ -1,0 +1,153 @@
+{
+  "team": "DAL",
+  "season": 2023,
+  "goal": "maximize_wins",
+  "constraints": {
+    "max_shift_pct_per_position": 0.03,
+    "total_delta_must_sum_to": 0.0,
+    "allowed_positions": [
+      "misc",
+      "dledge",
+      "ol",
+      "wrte",
+      "qb",
+      "cb",
+      "lb",
+      "s",
+      "rb",
+      "st"
+    ],
+    "note": "Deltas are in proportion points (e.g., +0.02 = +2%). Keep within max_shift_pct per position."
+  },
+  "current": {
+    "wins": 12,
+    "point_diff": 194,
+    "efficiency_score": 0.02435776501001765,
+    "league_benchmarks_cap_pct": {
+      "misc_pct": 0.22600000000000003,
+      "dledge_pct": 0.14,
+      "ol_pct": 0.11599999999999999,
+      "wrte_pct": 0.10799999999999998,
+      "qb_pct": 0.1,
+      "cb_pct": 0.088,
+      "lb_pct": 0.07600000000000001,
+      "s_pct": 0.06,
+      "rb_pct": 0.05,
+      "st_pct": 0.036000000000000004
+    },
+    "biggest_underspends_vs_avg": [
+      {
+        "position": "dledge_pct",
+        "delta": -0.010000000000000009
+      },
+      {
+        "position": "rb_pct",
+        "delta": -0.010000000000000002
+      },
+      {
+        "position": "misc_pct",
+        "delta": -0.006000000000000033
+      }
+    ],
+    "biggest_overspends_vs_avg": [
+      {
+        "position": "wrte_pct",
+        "delta": 0.01200000000000001
+      },
+      {
+        "position": "cb_pct",
+        "delta": 0.01200000000000001
+      },
+      {
+        "position": "qb_pct",
+        "delta": 0.009999999999999995
+      }
+    ]
+  },
+  "position_roi_summary": {
+    "top_positions_by_roi": [
+      {
+        "position": "ol_pct",
+        "roi": 6.368522526408345,
+        "corr_with_wins": 0.7387486130633679,
+        "avg_cap_pct": 0.11599999999999999
+      },
+      {
+        "position": "cb_pct",
+        "roi": 4.984877746734426,
+        "corr_with_wins": 0.4386692417126295,
+        "avg_cap_pct": 0.088
+      },
+      {
+        "position": "wrte_pct",
+        "roi": 4.664051141704315,
+        "corr_with_wins": 0.5037175233040659,
+        "avg_cap_pct": 0.10799999999999998
+      },
+      {
+        "position": "dledge_pct",
+        "roi": 3.4905555530372907,
+        "corr_with_wins": 0.4886777774252207,
+        "avg_cap_pct": 0.14
+      },
+      {
+        "position": "st_pct",
+        "roi": 2.9389400660774916,
+        "corr_with_wins": 0.10580184237878971,
+        "avg_cap_pct": 0.036000000000000004
+      }
+    ],
+    "bottom_positions_by_roi": [
+      {
+        "position": "rb_pct",
+        "roi": -9.77355554850442,
+        "corr_with_wins": -0.48867777742522106,
+        "avg_cap_pct": 0.05
+      },
+      {
+        "position": "lb_pct",
+        "roi": -7.888733861576422,
+        "corr_with_wins": -0.5995437734798081,
+        "avg_cap_pct": 0.07600000000000001
+      },
+      {
+        "position": "misc_pct",
+        "roi": -1.8178758936519528,
+        "corr_with_wins": -0.4108399519653414,
+        "avg_cap_pct": 0.22600000000000003
+      },
+      {
+        "position": "s_pct",
+        "roi": 0.0,
+        "corr_with_wins": 0.0,
+        "avg_cap_pct": 0.06
+      },
+      {
+        "position": "qb_pct",
+        "roi": 6.150013163288838e-16,
+        "corr_with_wins": 6.150013163288838e-17,
+        "avg_cap_pct": 0.1
+      }
+    ]
+  },
+  "required_output_format": {
+    "team": "DAL",
+    "season": 2023,
+    "scenarios": [
+      {
+        "name": "Conservative",
+        "moves": [
+          {
+            "position": "dlEDGE",
+            "delta_pct": 0.02
+          },
+          {
+            "position": "rb",
+            "delta_pct": -0.02
+          }
+        ],
+        "rationale": "Explain tradeoffs briefly"
+      }
+    ]
+  }
+}

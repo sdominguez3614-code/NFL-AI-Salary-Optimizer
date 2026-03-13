@@ -1,0 +1,64 @@
+{
+  "team": "DAL",
+  "season": 2023,
+  "scenarios": [
+    {
+      "name": "Conservative",
+      "moves": [
+        {
+          "position": "dledge",
+          "delta_pct": 0.02
+        },
+        {
+          "position": "rb",
+          "delta_pct": -0.02
+        }
+      ],
+      "rationale": "Shift a small amount from RB (lowest ROI) to DL/EDGE (higher ROI) to improve efficiency with minimal disruption."
+    },
+    {
+      "name": "Balanced",
+      "moves": [
+        {
+          "position": "ol",
+          "delta_pct": 0.02
+        },
+        {
+          "position": "dledge",
+          "delta_pct": 0.01
+        },
+        {
+          "position": "wrte",
+          "delta_pct": -0.02
+        },
+        {
+          "position": "rb",
+          "delta_pct": -0.01
+        }
+      ],
+      "rationale": "Reallocate from lower-ROI RB and slight WR overspend into OL and DL/EDGE, which show stronger correlation with wins."
+    },
+    {
+      "name": "Aggressive",
+      "moves": [
+        {
+          "position": "ol",
+          "delta_pct": 0.03
+        },
+        {
+          "position": "dledge",
+          "delta_pct": 0.03
+        },
+        {
+          "position": "rb",
+          "delta_pct": -0.03
+        },
+        {
+          "position": "lb",
+          "delta_pct": -0.03
+        }
+      ],
+      "rationale": "Maximize investment into OL and DL/EDGE (highest ROI positions) by reducing RB and LB allocations."
+    }
+  ]
+}
